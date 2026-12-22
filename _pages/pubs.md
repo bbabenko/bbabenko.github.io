@@ -229,6 +229,9 @@ Nadav Ben-Haim, Boris Babenko and Serge Belongie
 }</code></pre>
 
 <style>
+h3 {
+  margin-bottom: 4px;
+}
 pre.bibtex {
   background: #f9fff4;
   margin-top: 8px;
