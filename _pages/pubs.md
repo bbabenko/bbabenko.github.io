@@ -5,10 +5,24 @@ permalink: "/pubs.html"
 ---
 please see [my google scholar page](https://scholar.google.com/citations?user=HzfkQy4AAAAJ&hl=en&oi=ao) for more updated information.
 
+
+### "WeatherNext 3: Increasing resolution and performance of global weather models with raw observations"
+Stephan Rasp, Boris Babenko, Dominic Masters, Andrew El-Kadi, Samier Merchant, Guy Shalev, Ilan Price, Fred Zyda, Rémi Lam, Sasha Shysheya, Matthew Willson, Stratis Markou, Shreya Agrawal, Suhani Vora, Mohammed Alewi Hassen, Sunny Mak, Tom R. Andersson, Megan Bela, Akib Uddin, Nofar Peled Levi, Ben Gaiarin, Ferran Alet, Aaron Bell, Peter Battaglia, Alvaro Sanchez-Gonzalez  
+**arXiv**, 2026  
+[[pdf](https://arxiv.org/pdf/2609.03582)] [[arxiv](https://arxiv.org/abs/2609.03582)] [[webpage](https://deepmind.google/science/weathernext/)] [<a href="#" onclick="return toggleBibtex(this);">BibTex</a>]
+<pre class="bibtex" style="display: none;"><code>@misc{rasp2026,
+  title = {WeatherNext 3: Increasing resolution and performance of global weather models with raw observations},
+  author = {Stephan Rasp and Boris Babenko and Dominic Masters and Andrew El-Kadi and Samier Merchant and Guy Shalev and Ilan Price and Fred Zyda and R\'emi Lam and Sasha Shysheya and Matthew Willson and Stratis Markou and Shreya Agrawal and Suhani Vora and Mohammed Alewi Hassen and Sunny Mak and Tom R. Andersson and Megan Bela and Akib Uddin and Nofar Peled Levi and Ben Gaiarin and Ferran Alet and Aaron Bell and Peter Battaglia and Alvaro Sanchez-Gonzalez},
+  year = {2026},
+  eprint = {2609.03582},
+  archivePrefix = {arXiv},
+}</code></pre>
+
+
 ### "PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations"
 Guy Shalev, Stephan Rasp, Boris Babenko, Andrew El-Kadi, Mohammed Alewi Hassen, Samier Merchant, Fred Zyda, Dominic Masters, Ferran Alet, Salva Rühling Cachay, Ilan Price, Akib Uddin, Nofar Peled Levi, Ben Gaiarin, Aaron Bell, Peter Battaglia, Alvaro Sanchez-Gonzalez  
 **arXiv**, 2026  
-[[pdf](https://arxiv.org/pdf/2611.13941)] [[arxiv](https://arxiv.org/abs/2611.13941)] [<a href="#" onclick="return toggleBibtex(this);">BibTex</a>]
+[[pdf](https://arxiv.org/pdf/2611.13941)] [[arxiv](https://arxiv.org/abs/2611.13941)] [[webpage](https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/)] [<a href="#" onclick="return toggleBibtex(this);">BibTex</a>]
 <pre class="bibtex" style="display: none;"><code>@misc{shalev2026,
   title = {PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations},
   author = {Guy Shalev and Stephan Rasp and Boris Babenko and Andrew El-Kadi and Mohammed Alewi Hassen and Samier Merchant and Fred Zyda and Dominic Masters and Ferran Alet and Salva R\"uhling Cachay and Ilan Price and Akib Uddin and Nofar Peled Levi and Ben Gaiarin and Aaron Bell and Peter Battaglia and Alvaro Sanchez-Gonzalez},
@@ -17,17 +31,7 @@ Guy Shalev, Stephan Rasp, Boris Babenko, Andrew El-Kadi, Mohammed Alewi Hassen, 
   archivePrefix = {arXiv},
 }</code></pre>
 
-### "WeatherNext 3: Increasing resolution and performance of global weather models with raw observations"
-Stephan Rasp, Boris Babenko, Dominic Masters, Andrew El-Kadi, Samier Merchant, Guy Shalev, Ilan Price, Fred Zyda, Rémi Lam, Sasha Shysheya, Matthew Willson, Stratis Markou, Shreya Agrawal, Suhani Vora, Mohammed Alewi Hassen, Sunny Mak, Tom R. Andersson, Megan Bela, Akib Uddin, Nofar Peled Levi, Ben Gaiarin, Ferran Alet, Aaron Bell, Peter Battaglia, Alvaro Sanchez-Gonzalez  
-**arXiv**, 2026  
-[[pdf](https://arxiv.org/pdf/2609.03582)] [[arxiv](https://arxiv.org/abs/2609.03582)] [<a href="#" onclick="return toggleBibtex(this);">BibTex</a>]
-<pre class="bibtex" style="display: none;"><code>@misc{rasp2026,
-  title = {WeatherNext 3: Increasing resolution and performance of global weather models with raw observations},
-  author = {Stephan Rasp and Boris Babenko and Dominic Masters and Andrew El-Kadi and Samier Merchant and Guy Shalev and Ilan Price and Fred Zyda and R\'emi Lam and Sasha Shysheya and Matthew Willson and Stratis Markou and Shreya Agrawal and Suhani Vora and Mohammed Alewi Hassen and Sunny Mak and Tom R. Andersson and Megan Bela and Akib Uddin and Nofar Peled Levi and Ben Gaiarin and Ferran Alet and Aaron Bell and Peter Battaglia and Alvaro Sanchez-Gonzalez},
-  year = {2026},
-  eprint = {2609.03582},
-  archivePrefix = {arXiv},
-}</code></pre>
+
 
 ### "An Operational Deep Learning System for Satellite-Based High-Resolution Global Nowcasting"
 Shreya Agrawal, Mohammed Alewi Hassen, Emmanuel Asiedu Brempong, Boris Babenko, Fred Zyda, Olivia Graham, Di Li, Samier Merchant, Santiago Hincapie Potes, Tyler Russell, Danny Cheresnick, Aditya Prakash Kakkirala, Stephan Rasp, Avinatan Hassidim, Yossi Matias, Nal Kalchbrenner, Pramod Gupta, Jason Hickey, Aaron Bell  
